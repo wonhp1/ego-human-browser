@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs & Temporary outputs
+*.log
+npm-debug.log*
+tmp/
+reports/
+recordings/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
